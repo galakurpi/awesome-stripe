@@ -140,6 +140,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Stripe API Best Practices](https://stripe.com/docs/best-practices) – Recommendations for building safe and scalable integrations.
 - [Scaling SaaS with Stripe](https://stripe.com/resources) – Guides and case studies for SaaS product growth.
 - [Subscription Billing Tour](https://stripe.com/docs/billing/subscriptions/overview) – Overview of subscription capabilities and workflows.
+- [Stripe Pre-Launch Security Checklist](https://github.com/galakurpi/stripe-prelaunch-security-checklist) – Practical pre-launch security checklist covering client-trusted amounts, raw-body webhook signature verification, idempotency/race conditions, and key hygiene.
 
 ### Courses
 - *Build SaaS with Stripe* – Courses covering subscription workflows and API usage.
